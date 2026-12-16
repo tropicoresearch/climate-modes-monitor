@@ -7,16 +7,12 @@
     "qbo_u30": {
       "name": "Equatorial Zonal Wind at 30 hPa",
       "pressure_hpa": 30,
-      "value": 15.91,
+      "value": 14.57,
       "unit": "m/s",
-      "date": "2026-10-01",
-      "period": "Oct 2026",
+      "date": "2026-11-01",
+      "period": "Nov 2026",
       "wind_regime_at_level": "Westerly",
       "history": [
-        {
-          "date": "2021-11-01",
-          "value": -19.78
-        },
         {
           "date": "2021-12-01",
           "value": -21.58
@@ -252,22 +248,22 @@
         {
           "date": "2026-10-01",
           "value": 15.91
+        },
+        {
+          "date": "2026-11-01",
+          "value": 14.57
         }
       ]
     },
     "qbo_u50": {
       "name": "Equatorial Zonal Wind at 50 hPa",
       "pressure_hpa": 50,
-      "value": 13.45,
+      "value": 12.76,
       "unit": "m/s",
-      "date": "2026-10-01",
-      "period": "Oct 2026",
+      "date": "2026-11-01",
+      "period": "Nov 2026",
       "wind_regime_at_level": "Westerly",
       "history": [
-        {
-          "date": "2021-11-01",
-          "value": -0.63
-        },
         {
           "date": "2021-12-01",
           "value": -3.23
@@ -503,74 +499,78 @@
         {
           "date": "2026-10-01",
           "value": 13.45
+        },
+        {
+          "date": "2026-11-01",
+          "value": 12.76
         }
       ]
     }
   },
   "vertical_profile": {
-    "date": "2026-10-01",
-    "period": "Oct 2026",
+    "date": "2026-11-01",
+    "period": "Nov 2026",
     "location": "Singapore",
     "levels": [
       {
         "pressure_hpa": 10.0,
-        "zonal_wind_ms": 8.1
+        "zonal_wind_ms": -19.6
       },
       {
         "pressure_hpa": 12.0,
-        "zonal_wind_ms": 16.1
+        "zonal_wind_ms": -8.1
       },
       {
         "pressure_hpa": 15.0,
-        "zonal_wind_ms": 17.6
-      },
-      {
-        "pressure_hpa": 20.0,
-        "zonal_wind_ms": 17.5
-      },
-      {
-        "pressure_hpa": 25.0,
-        "zonal_wind_ms": 15.1
-      },
-      {
-        "pressure_hpa": 30.0,
-        "zonal_wind_ms": 14.0
-      },
-      {
-        "pressure_hpa": 35.0,
-        "zonal_wind_ms": 12.7
-      },
-      {
-        "pressure_hpa": 40.0,
-        "zonal_wind_ms": 11.8
-      },
-      {
-        "pressure_hpa": 45.0,
-        "zonal_wind_ms": 11.0
-      },
-      {
-        "pressure_hpa": 50.0,
-        "zonal_wind_ms": 9.7
-      },
-      {
-        "pressure_hpa": 60.0,
-        "zonal_wind_ms": 8.6
-      },
-      {
-        "pressure_hpa": 70.0,
         "zonal_wind_ms": 7.0
       },
       {
+        "pressure_hpa": 20.0,
+        "zonal_wind_ms": 16.7
+      },
+      {
+        "pressure_hpa": 25.0,
+        "zonal_wind_ms": 14.8
+      },
+      {
+        "pressure_hpa": 30.0,
+        "zonal_wind_ms": 12.7
+      },
+      {
+        "pressure_hpa": 35.0,
+        "zonal_wind_ms": 11.9
+      },
+      {
+        "pressure_hpa": 40.0,
+        "zonal_wind_ms": 12.5
+      },
+      {
+        "pressure_hpa": 45.0,
+        "zonal_wind_ms": 11.3
+      },
+      {
+        "pressure_hpa": 50.0,
+        "zonal_wind_ms": 10.4
+      },
+      {
+        "pressure_hpa": 60.0,
+        "zonal_wind_ms": 8.1
+      },
+      {
+        "pressure_hpa": 70.0,
+        "zonal_wind_ms": 6.3
+      },
+      {
         "pressure_hpa": 80.0,
-        "zonal_wind_ms": 3.8
+        "zonal_wind_ms": 3.9
       },
       {
         "pressure_hpa": 90.0,
-        "zonal_wind_ms": -0.7
+        "zonal_wind_ms": 1.6
       },
       {
         "pressure_hpa": 100.0,
-        "zonal_wind_ms": -5.5
+        "zonal_wind_ms": -2.9
       }
     ]
   }

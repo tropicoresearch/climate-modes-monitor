@@ -9,16 +9,12 @@
   "metrics": {
     "na_ssta": {
       "name": "North Atlantic SST Anomaly",
-      "value": 0.7,
+      "value": 0.78,
       "unit": "°C",
-      "date": "2026-10-01",
-      "period": "Oct 2026",
+      "date": "2026-11-01",
+      "period": "Nov 2026",
       "sign": "Positive",
       "history": [
-        {
-          "date": "2021-11-01",
-          "value": 0.57
-        },
         {
           "date": "2021-12-01",
           "value": 0.47
@@ -254,21 +250,21 @@
         {
           "date": "2026-10-01",
           "value": 0.7
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.78
         }
       ]
     },
     "na_ssta_12m": {
       "name": "12-month trailing mean",
-      "value": 0.462,
+      "value": 0.482,
       "unit": "°C",
-      "date": "2026-10-01",
-      "period": "Oct 2026",
+      "date": "2026-11-01",
+      "period": "Nov 2026",
       "sign": "Positive",
       "history": [
-        {
-          "date": "2021-11-01",
-          "value": 0.366
-        },
         {
           "date": "2021-12-01",
           "value": 0.383
@@ -504,21 +500,21 @@
         {
           "date": "2026-10-01",
           "value": 0.462
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.482
         }
       ]
     },
     "na_ssta_120m": {
       "name": "120-month trailing mean",
-      "value": 0.447,
+      "value": 0.45,
       "unit": "°C",
-      "date": "2026-10-01",
-      "period": "Oct 2026",
+      "date": "2026-11-01",
+      "period": "Nov 2026",
       "sign": "Positive",
       "history": [
-        {
-          "date": "2021-11-01",
-          "value": 0.231
-        },
         {
           "date": "2021-12-01",
           "value": 0.235
@@ -754,6 +750,10 @@
         {
           "date": "2026-10-01",
           "value": 0.447
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.45
         }
       ]
     }
